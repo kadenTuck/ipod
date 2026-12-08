@@ -144,7 +144,7 @@ function applySettings(){
  r.setProperty('--wp',WP?'url("'+WP+'")':'none');
  $('#screen').classList.toggle('haswp',!!WP);
  $('#ipod').dataset.finish=S.finish;
- document.querySelector('meta[name=theme-color]').content=S.page;
+ const tc=document.querySelector('meta[name=theme-color]');if(tc)tc.content=S.page;
 }
 let AC=null;
 function tick(){
